@@ -1,0 +1,23 @@
+¿Qué es la programación?
+R/ La programación es la disciplina técnica dentro de la informática que consiste en le diseño, creación, prueba, depuración y mantenimiento de código fuente que implementa algoritmos y estructura de datos para que un sistema computacional ejecute tareas específicas.
+
+¿Qué es programar?
+R/ Programar es  la habilidad técnica de crear y desarrollar instrucciones computacionales estructuradas usando un lenguaje de programación para controlar el comportamiento de un sistema informático.
+
+¿Qué es un programador?
+R/ Un programador es el profesional que diseña, implementa y mantiene programas informáticos mediante un lenguaje de programación y herramientas de desarrollo.
+
+¿Qué es un programa informático?
+R/ Un programa es un conjunto de instrucciones estructuradas y codificadas en un lenguaje de programación, diseñadas para ser ejecutadas por una computadora con el fin de realizar una tarea específica o resolver un problema.
+
+¿Qué es un lenguaje de programación?
+R/ Un lenguaje de programación es un sistema formal de notación,  compuesto por reglas sintácticas, semánticas y estructuradas que permiten expresar algoritmos, estructuras de datos y operaciones computacionales de manera que puedan ser traducidas a instrucciones ejecutables por una máquina.
+
+¿Qué es un algoritmo?
+R/ Un algoritmo es un conjunto finito, ordenado y no ambiguo de instrucciones o pasos lógicos, diseñado para resolver un problema, transformar datos de entrada en resultados de salida o ejecutar una tarea computacional específica. El algoritmo es la base lógica abstracta sobre la cuál se construyen los programas.
+
+¿Qué es un código?
+R/ Un código es la representación textual, simbólica y estructurada de instrucciones, declaraciones y expresiones escritas conforme a la sintaxis y semántica de un lenguaje de programación, con el intérprete, compilador o ensamblador para crear un comportamiento en un sistema computacional determinado. 
+
+¿Qué es un intérprete?
+R/ Un intérprete es un programa traductor y ejecutor que analiza y procesa instrucciones escritas en un lenguaje de alto nivel de manera directa y generalmente secuencia, ejecutándoles sin necesidad de generar previamente un archivo ejecutable independiente.
