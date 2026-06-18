@@ -30,3 +30,14 @@ elif numero == 0:
     
 else:
     print("Hijo tu número es negativo")
+    
+#Operaciones de comparaion (son símbolos claves que permiten comparar dos valores
+# y devuelven un resultado boolean, se usan con las condicionales para tomar decisiones)
+# == igual que
+# > mayor que
+# < menor que
+# >= mayor o igual que
+# <= menor o igual que
+# != diferente que
+
+print(10 != 5) #True, 10 es diferente a 5
